@@ -1,0 +1,17 @@
+name: Check installs
+
+on:
+  pull_request:
+  workflow_dispatch: # update-pins.yml starts this on its own branch
+
+permissions:
+  contents: read
+
+jobs:
+  installs:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v7
+      - run: npm install -g @anthropic-ai/claude-code @github/copilot
+      - run: scripts/check-installs.sh

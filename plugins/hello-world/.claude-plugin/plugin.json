@@ -1,0 +1,9 @@
+{
+  "name": "hello-world",
+  "description": "Checks that the Lean TECHniques marketplace is installed and working.",
+  "author": {
+    "name": "Lean TECHniques",
+    "url": "https://leantechniques.com"
+  },
+  "license": "MIT"
+}
